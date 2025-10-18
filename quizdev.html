@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz Tech</title>
+    <link rel="stylesheet" href="quiz.css" />
+  </head>
+  <body>
+  <body>
+  <div class="app">
+    <h1>Quiz sobre Desenvolvimento Web</h1>
+    <div class="quiz">
+      <h2 id="question">Question goes here</h2>
+      <div id="answer-buttons">
+        <button class="btn">Answer 1</button>
+        <button class="btn">Answer 2</button>
+        <button class="btn">Answer 3</button>
+        <button class="btn">Answer 4</button>
+      </div>
+      <div class="botoes-finais">
+        <button id="next-btn">Next</button>
+        <button id="home-btn" style="display: none;">Início</button>
+      </div>
+      
+      <div id="resultadoFinal" style="display: none; margin-top: 20px; align-items: center; justify-content: space-between;">
+        <div>
+          <p><strong>Acertos:</strong> <span id="acertos"></span></p>
+          <p><strong>Erros:</strong> <span id="erros"></span></p>
+        </div>
+        <canvas id="graficoResultado" width="120" height="120"></canvas>
+      </div>
+      
+    </div>
+  </div>
+  
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="quiz.js"></script>
+
+  </body>
+</html>
